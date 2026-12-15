@@ -14,7 +14,6 @@ import {
 import { EnquiryForm } from "../components/EnquiryForm";
 import { COMPANY, IAA_ADVISER, OFFICIAL_NZ, SERVICE_FEE } from "../company";
 import { OTHER_COMMON, WAIVER_COUNTRIES } from "../lib/waiver";
-import nzHero from "../assets/nz-hero.jpg";
 
 const pathways = [
   {
@@ -167,11 +166,11 @@ export function HomePage() {
               <span className="chip">Human support by email</span>
             </div>
             <div className="hero-ctas">
-              <a href="#pathways" className="btn btn-primary">
-                Learn more
+              <a href="#apply" className="btn btn-primary">
+                Start enquiry
               </a>
-              <a href="#checker" className="btn btn-outline">
-                Check what you need
+              <a href="#pathways" className="btn btn-outline">
+                Learn more
               </a>
             </div>
             <p className="hero-note">
@@ -183,17 +182,69 @@ export function HomePage() {
           </div>
 
           <div className="hero-media">
-            <div className="hero-media-frame">
-              <img src={nzHero} alt="New Zealand landscape" width={900} height={1120} />
+            <div className="card hero-form-card">
+              <div className="eyebrow" style={{ marginBottom: "0.65rem" }}>
+                Short enquiry
+              </div>
+              <h2 style={{ margin: "0 0 0.35rem", fontSize: "1.35rem", fontWeight: 800 }}>
+                Tell us your plans
+              </h2>
+              <p style={{ margin: "0 0 1rem", color: "var(--ink-soft)", fontSize: "0.92rem" }}>
+                No payment on this step — we reply with the pathway and fee.
+              </p>
+              <EnquiryForm compact />
             </div>
-            <div className="float-card top">
-              <div className="ok">Reviewed</div>
-              <strong>Visa files checked under an IAA licence before lodging.</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="apply" className="band band-white">
+        <div className="wrap apply-grid">
+          <div>
+            <p className="kicker">Licensed assistance</p>
+            <h2>Same short form, full licence on file</h2>
+            <p className="section-lede">
+              Prefer to scroll here first? The enquiry above is the same form. We reply with the usual
+              pathway and a clear fee breakdown — no charge until you choose to proceed.
+            </p>
+            <ul className="benefit-ticks">
+              {[
+                "Takes about a minute",
+                `Service from $${SERVICE_FEE} per traveler`,
+                `IAA licence ${IAA_ADVISER.licenceNumber} on file`,
+                "Official DIY always available",
+              ].map((t) => (
+                <li key={t}>
+                  <CheckCircle2 size={16} color="var(--teal)" />
+                  <span>{t}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="licence-strip" style={{ marginTop: "1.5rem" }}>
+              <div>
+                <div className="eyebrow">New Zealand immigration licence</div>
+                <p>
+                  {IAA_ADVISER.name} · Licence {IAA_ADVISER.licenceNumber} · {IAA_ADVISER.role} ·{" "}
+                  {COMPANY.legalName}
+                </p>
+                <p className="licence-note">
+                  Immigration advice is provided under a current Immigration Advisers Authority
+                  licence — not by an unlicensed third party.
+                </p>
+              </div>
+              <a
+                href={IAA_ADVISER.registerUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-primary btn-sm"
+              >
+                Verify IAA licence
+                <ExternalLink size={14} />
+              </a>
             </div>
-            <div className="float-card bottom">
-              <div className="ok">Every pathway</div>
-              <strong>NZeTA for waiver passports · visas when a short visit isn’t enough.</strong>
-            </div>
+          </div>
+          <div className="card">
+            <EnquiryForm compact />
           </div>
         </div>
       </section>
@@ -329,58 +380,6 @@ export function HomePage() {
         </div>
       </section>
 
-      <section id="apply" className="band band-white">
-        <div className="wrap">
-          <p className="kicker">Start here</p>
-          <h2>Send a short enquiry</h2>
-          <p className="section-lede">
-            No payment on this step. We reply with the usual pathway and a clear fee breakdown.
-          </p>
-          <div className="apply-grid">
-            <div>
-              <ul className="benefit-ticks">
-                {[
-                  "Takes about a minute",
-                  `Service from $${SERVICE_FEE} per traveler`,
-                  `IAA licence ${IAA_ADVISER.licenceNumber} on file`,
-                  "Official DIY always available",
-                ].map((t) => (
-                  <li key={t}>
-                    <CheckCircle2 size={16} color="var(--teal)" />
-                    <span>{t}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="licence-strip" style={{ marginTop: "1.5rem" }}>
-                <div>
-                  <div className="eyebrow">New Zealand immigration licence</div>
-                  <p>
-                    {IAA_ADVISER.name} · Licence {IAA_ADVISER.licenceNumber} · {IAA_ADVISER.role} ·{" "}
-                    {COMPANY.legalName}
-                  </p>
-                  <p className="licence-note">
-                    Immigration advice is provided under a current Immigration Advisers Authority
-                    licence — not by an unlicensed third party.
-                  </p>
-                </div>
-                <a
-                  href={IAA_ADVISER.registerUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-primary btn-sm"
-                >
-                  Verify IAA licence
-                  <ExternalLink size={14} />
-                </a>
-              </div>
-            </div>
-            <div className="card">
-              <EnquiryForm compact />
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="band">
         <div className="wrap">
           <p className="kicker">Common questions</p>
@@ -416,8 +415,8 @@ export function HomePage() {
               email. Explore the pathways, or send a note and we’ll come back within one business day.
             </p>
             <div className="hero-ctas">
-              <a href="#pathways" className="btn btn-teal">
-                Learn more
+              <a href="#apply" className="btn btn-teal">
+                Start enquiry
               </a>
               <Link to="/contact" className="btn btn-outline" style={{ borderColor: "rgba(255,255,255,.35)", color: "#fff", background: "transparent" }}>
                 Contact us

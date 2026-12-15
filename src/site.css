@@ -800,6 +800,17 @@ img {
   background: var(--bg);
 }
 
+.hero-form-card {
+  width: 100%;
+  max-width: 440px;
+  margin-left: auto;
+  box-shadow: 0 18px 50px rgba(12, 42, 31, 0.12);
+}
+
+.hero-form-card .btn {
+  width: 100%;
+}
+
 .apply-grid {
   display: grid;
   gap: 1.25rem;

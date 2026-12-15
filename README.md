@@ -2,10 +2,9 @@
 
 Standalone Google Ads / certification landing for **New Zealand NZeTA & visitor visas**.
 
-**Company:** LEGALMOVA - FZCO (trading as GoVisa Europe)  
+**Company:** Avenues Overseas, LegalMova - FZCO (trading as GoVisa Europe)  
 **Licence:** 87349 · Dubai Integrated Economic Zones Authority  
-**Licence premises (FZCO):** IFZA Properties, DSO-IFZA, Dubai Silicon Oasis, Dubai, UAE  
-**Business address on site:** 307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India  
+**Business address:** 307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India (Effective from 25 June 2026)  
 **Manager:** Sarah Jellal  
 **Website:** https://govisaeurope.com  
 **Email:** support@govisaeurope.com  

@@ -1,7 +1,7 @@
 /** Company + NZ licensed immigration adviser (IAA) on the team. */
 
 export const COMPANY = {
-  legalName: "LEGALMOVA - FZCO",
+  legalName: "Avenues Overseas, LegalMova - FZCO",
   /** Public brand / trade name on the website. */
   dba: "GoVisa Europe",
   brand: "GoVisa Europe",
@@ -12,11 +12,11 @@ export const COMPANY = {
   manager: "Sarah Jellal",
   activities: "Immigration Services",
   officeAddress:
-    "307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India",
+    "307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India (Effective from 25 June 2026)",
   registeredAddress:
-    "307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India",
+    "307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India (Effective from 25 June 2026)",
   postalAddress:
-    "307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India",
+    "307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India (Effective from 25 June 2026)",
   email: "support@govisaeurope.com",
   businessPhone: "",
   directDial: "",
@@ -25,7 +25,7 @@ export const COMPANY = {
   websiteAlt: "",
   governingLaw: "India",
   jurisdiction: "Ahmedabad, Gujarat, India",
-  registrationLabel: "Dubai FZCO",
+  registrationLabel: "FZCO",
   siteName: "GoVisa Europe — New Zealand",
 } as const;
 

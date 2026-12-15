@@ -1,0 +1,8 @@
+{
+  "name": "govisaeurope-nz",
+  "compatibility_date": "2024-11-12",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

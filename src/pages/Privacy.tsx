@@ -79,9 +79,9 @@ export function PrivacyPage() {
 
             <h2>6. International transfers</h2>
             <p>
-              We are based in the United Arab Emirates and may process information in the UAE, New
-              Zealand and other countries where our providers operate. Where required, we use
-              appropriate safeguards for cross-border transfers.
+              We operate from India and may process information in India, New Zealand and other
+              countries where our providers operate. Where required, we use appropriate safeguards for
+              cross-border transfers.
             </p>
 
             <h2>7. Retention</h2>

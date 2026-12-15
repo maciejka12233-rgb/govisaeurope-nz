@@ -12,19 +12,19 @@ export const COMPANY = {
   manager: "Sarah Jellal",
   activities: "Immigration Services",
   officeAddress:
-    "IFZA Properties, DSO-IFZA, Dubai Silicon Oasis, Dubai, United Arab Emirates",
+    "307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India",
   registeredAddress:
-    "IFZA Properties, DSO-IFZA, Dubai Silicon Oasis, Dubai, United Arab Emirates",
+    "307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India",
   postalAddress:
-    "IFZA Properties, DSO-IFZA, Dubai Silicon Oasis, Dubai, United Arab Emirates",
+    "307 Aditya, B/H Sardar Patel Sewa Samaj, Mithakali Six Roads, Ahmedabad, Gujarat, 380006, India",
   email: "support@govisaeurope.com",
   businessPhone: "",
   directDial: "",
   mobilePhone: "",
   website: "https://govisaeurope.com",
   websiteAlt: "",
-  governingLaw: "United Arab Emirates",
-  jurisdiction: "Dubai, United Arab Emirates",
+  governingLaw: "India",
+  jurisdiction: "Ahmedabad, Gujarat, India",
   registrationLabel: "Dubai FZCO",
   siteName: "GoVisa Europe — New Zealand",
 } as const;

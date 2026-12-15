@@ -50,10 +50,10 @@ export function Footer() {
         </div>
         <div>
           <p className="footer-note">
-            This website is owned and run by {COMPANY.legalName} (trading as {COMPANY.dba}), a
-            privately held free zone company in Dubai, United Arab Emirates. We have no affiliation
-            with, and are not endorsed by or acting for, the New Zealand Government or Immigration
-            New Zealand. You can always apply directly at{" "}
+            This website is owned and run by {COMPANY.legalName} (trading as {COMPANY.dba}), with
+            business premises at {COMPANY.officeAddress}. We have no affiliation with, and are not
+            endorsed by or acting for, the New Zealand Government or Immigration New Zealand. You can
+            always apply directly at{" "}
             <a href={OFFICIAL_NZ.url} target="_blank" rel="noopener noreferrer">
               {OFFICIAL_NZ.host}
             </a>

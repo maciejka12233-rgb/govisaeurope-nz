@@ -36,7 +36,7 @@ export const IAA_ADVISER = {
   title: "Licensed Immigration Adviser",
   authority: "Immigration Advisers Authority (IAA)",
   authorityShort: "IAA",
-  role: "Employee",
+  role: "Owner",
   registerUrl:
     "https://app.mbieregisters.govt.nz/iaa/ext/adviser/view/201000972",
   registerLabel: "Verify IAA licence",

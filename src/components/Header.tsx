@@ -31,8 +31,8 @@ export function Header() {
           </Link>
 
           <div className="nav-links desktop">
-            <a href={onHome ? "#pathways" : "/#pathways"}>Learn More</a>
-            <a href={onHome ? "#requirements" : "/#requirements"}>Requirements</a>
+            <a href={onHome ? "#checker" : "/#checker"}>Check passport</a>
+            <a href={onHome ? "#apply" : "/#apply"}>Apply</a>
             <NavLink to="/about" className={({ isActive }) => (isActive ? "active" : undefined)}>
               About Us
             </NavLink>
@@ -58,9 +58,9 @@ export function Header() {
           </div>
 
           <div className="nav-actions">
-            <Link to={onHome ? "/#apply" : "/contact"} className="btn btn-primary btn-sm">
-              Learn More
-            </Link>
+            <a href={onHome ? "#apply" : "/contact"} className="btn btn-primary btn-sm">
+              Apply
+            </a>
             <button
               type="button"
               className="menu-btn mobile"
@@ -74,11 +74,11 @@ export function Header() {
 
         {menuOpen ? (
           <div className="mobile-menu">
-            <a href={onHome ? "#pathways" : "/#pathways"} onClick={() => setMenuOpen(false)}>
-              Learn More
+            <a href={onHome ? "#checker" : "/#checker"} onClick={() => setMenuOpen(false)}>
+              Check passport
             </a>
-            <a href={onHome ? "#requirements" : "/#requirements"} onClick={() => setMenuOpen(false)}>
-              Requirements
+            <a href={onHome ? "#apply" : "/#apply"} onClick={() => setMenuOpen(false)}>
+              Apply
             </a>
             <Link to="/about" onClick={() => setMenuOpen(false)}>
               About Us

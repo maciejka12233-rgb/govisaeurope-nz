@@ -30,7 +30,11 @@ export function Footer() {
             <div>
               <h3>New Zealand licence</h3>
               <p>
-                {IAA_ADVISER.nameShort} · {IAA_ADVISER.licenceNumber} · {IAA_ADVISER.role}
+                The business owner holds a New Zealand IAA licence:
+                <br />
+                <strong>
+                  {IAA_ADVISER.name} · Licence {IAA_ADVISER.licenceNumber} · {IAA_ADVISER.role}
+                </strong>
                 <br />
                 <a href={IAA_ADVISER.registerUrl} target="_blank" rel="noopener noreferrer">
                   Verify on the IAA register
@@ -42,7 +46,7 @@ export function Footer() {
             <Link to="/terms">Terms and Conditions</Link>
             <Link to="/privacy">Privacy Policy</Link>
             <Link to="/cookies">Cookie Policy</Link>
-            <Link to="/refund">Payment Refund Cancel</Link>
+            <Link to="/refund">Payment & Refund Policy</Link>
             <Link to="/disclaimer">Disclaimer</Link>
             <Link to="/about">About Us</Link>
             <Link to="/contact">Contact Us</Link>
@@ -51,9 +55,11 @@ export function Footer() {
         <div>
           <p className="footer-note">
             This website is owned and run by {COMPANY.legalName} (trading as {COMPANY.dba}), with
-            business premises at {COMPANY.officeAddress}. We have no affiliation with, and are not
-            endorsed by or acting for, the New Zealand Government or Immigration New Zealand. You can
-            always apply directly at{" "}
+            business premises at {COMPANY.officeAddress}. Immigration advice is provided under the
+            New Zealand IAA licence held by the business owner, {IAA_ADVISER.name} (licence{" "}
+            {IAA_ADVISER.licenceNumber}). We have no affiliation with, and are not endorsed by or
+            acting for, the New Zealand Government or Immigration New Zealand. You can always apply
+            directly at{" "}
             <a href={OFFICIAL_NZ.url} target="_blank" rel="noopener noreferrer">
               {OFFICIAL_NZ.host}
             </a>

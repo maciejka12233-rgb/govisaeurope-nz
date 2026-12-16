@@ -112,7 +112,7 @@ const faqs = [
   },
   {
     q: "Who holds the New Zealand immigration licence?",
-    a: `The business owner, ${IAA_ADVISER.name}, holds IAA licence ${IAA_ADVISER.licenceNumber}. Immigration advice on files we handle is provided under that licence.`,
+    a: `${IAA_ADVISER.name} (${IAA_ADVISER.role}) holds IAA licence ${IAA_ADVISER.licenceNumber} for ${COMPANY.legalName}. Immigration advice on files we handle is provided under that licence.`,
   },
 ] as const;
 
@@ -486,7 +486,7 @@ export function HomePage() {
               {[
                 "Takes about a minute",
                 `Service from $${SERVICE_FEE} per traveler`,
-                `Owner IAA licence ${IAA_ADVISER.licenceNumber} on file`,
+                `IAA licence ${IAA_ADVISER.licenceNumber} on file`,
                 "Official DIY always available",
               ].map((t) => (
                 <li key={t}>
@@ -499,12 +499,13 @@ export function HomePage() {
               <div>
                 <div className="eyebrow">New Zealand immigration licence</div>
                 <p>
-                  Business owner {IAA_ADVISER.name} · Licence {IAA_ADVISER.licenceNumber} ·{" "}
+                  {IAA_ADVISER.name} · Licence {IAA_ADVISER.licenceNumber} · {IAA_ADVISER.role} ·{" "}
                   {COMPANY.legalName}
                 </p>
                 <p className="licence-note">
                   Immigration advice is provided under a current Immigration Advisers Authority
-                  licence held by the business owner — not by an unlicensed third party.
+                  licence held by the self-employed business owner — not by an unlicensed third
+                  party.
                 </p>
               </div>
               <a
@@ -582,8 +583,8 @@ export function HomePage() {
             </div>
             <p style={{ marginTop: "1rem", opacity: 0.85, fontSize: "0.88rem" }}>
               <BadgeCheck size={14} style={{ verticalAlign: "-2px", marginRight: 6 }} />
-              Owner-licensed IAA adviser · <ShieldCheck size={14} style={{ verticalAlign: "-2px" }} />{" "}
-              Independent private service
+              Self-employed IAA licence on file ·{" "}
+              <ShieldCheck size={14} style={{ verticalAlign: "-2px" }} /> Independent private service
             </p>
           </div>
         </div>

@@ -89,15 +89,18 @@ export function AboutPage() {
             <article className="about-point">
               <h3>Business details</h3>
               <p>
-                {COMPANY.legalName} (trading as {COMPANY.dba})
-                <br />
-                Licence {COMPANY.licenseNumber} · {COMPANY.licenseAuthority}
-                <br />
-                Manager: {COMPANY.manager}
+                {COMPANY.legalName}
                 <br />
                 {COMPANY.officeAddress}
                 <br />
-                <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
+                Email: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
+                <br />
+                Business: {COMPANY.businessPhone} · Direct: {COMPANY.directDial} · Mobile:{" "}
+                {COMPANY.mobilePhone}
+                <br />
+                Websites: govisaeurope.com · avenuesoverseas.com
+                <br />
+                IAA: {IAA_ADVISER.name} · {IAA_ADVISER.licenceNumber} · {IAA_ADVISER.role}
               </p>
             </article>
           </div>

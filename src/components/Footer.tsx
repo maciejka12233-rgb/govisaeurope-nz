@@ -8,36 +8,53 @@ export function Footer() {
         <div>
           <div className="footer-grid-top">
             <div>
-              <h3>{COMPANY.legalName}</h3>
+              <h3>Business (as on IAA register)</h3>
               <p>
-                Trading as {COMPANY.dba}
-                <br />
-                Licence {COMPANY.licenseNumber} · {COMPANY.licenseAuthority}
+                <strong>{COMPANY.legalName}</strong>
                 <br />
                 {COMPANY.officeAddress}
+                <br />
+                Relationship: {IAA_ADVISER.role} · Primary business
               </p>
             </div>
             <div>
-              <h3>{COMPANY.email}</h3>
+              <h3>Contact</h3>
               <p>
+                Email:{" "}
                 <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
                 <br />
+                Business:{" "}
+                <a href={`tel:${COMPANY.businessPhone.replace(/\s+/g, "")}`}>
+                  {COMPANY.businessPhone}
+                </a>
+                <br />
+                Direct dial:{" "}
+                <a href={`tel:${COMPANY.directDial.replace(/\s+/g, "")}`}>{COMPANY.directDial}</a>
+                <br />
+                Mobile:{" "}
+                <a href={`tel:${COMPANY.mobilePhone.replace(/\s+/g, "")}`}>{COMPANY.mobilePhone}</a>
+                <br />
+                Websites:{" "}
                 <a href={COMPANY.website} target="_blank" rel="noopener noreferrer">
-                  {COMPANY.website.replace(/^https?:\/\//, "")}
+                  govisaeurope.com
+                </a>
+                {" · "}
+                <a href={COMPANY.websiteAlt} target="_blank" rel="noopener noreferrer">
+                  avenuesoverseas.com
                 </a>
               </p>
             </div>
             <div>
-              <h3>New Zealand licence</h3>
+              <h3>New Zealand IAA licence</h3>
               <p>
-                The business owner holds a New Zealand IAA licence:
+                The business owner / self-employed adviser holds a current New Zealand IAA licence:
                 <br />
                 <strong>
                   {IAA_ADVISER.name} · Licence {IAA_ADVISER.licenceNumber} · {IAA_ADVISER.role}
                 </strong>
                 <br />
                 <a href={IAA_ADVISER.registerUrl} target="_blank" rel="noopener noreferrer">
-                  Verify on the IAA register
+                  Verify on the IAA register (Contact Details)
                 </a>
               </p>
             </div>
@@ -54,19 +71,19 @@ export function Footer() {
         </div>
         <div>
           <p className="footer-note">
-            This website is owned and run by {COMPANY.legalName} (trading as {COMPANY.dba}), with
-            business premises at {COMPANY.officeAddress}. Immigration advice is provided under the
-            New Zealand IAA licence held by the business owner, {IAA_ADVISER.name} (licence{" "}
-            {IAA_ADVISER.licenceNumber}). We have no affiliation with, and are not endorsed by or
-            acting for, the New Zealand Government or Immigration New Zealand. You can always apply
-            directly at{" "}
+            This website (<strong>govisaeurope.com</strong>) is owned and operated by{" "}
+            <strong>{COMPANY.legalName}</strong>, with business address {COMPANY.officeAddress}.
+            Contact email: {COMPANY.email}. Immigration advice is provided under New Zealand IAA
+            licence {IAA_ADVISER.licenceNumber} held by {IAA_ADVISER.name} ({IAA_ADVISER.role}). We
+            have no affiliation with, and are not endorsed by or acting for, the New Zealand
+            Government or Immigration New Zealand. You can always apply directly at{" "}
             <a href={OFFICIAL_NZ.url} target="_blank" rel="noopener noreferrer">
               {OFFICIAL_NZ.host}
             </a>
             .
           </p>
           <p className="footer-note" style={{ marginTop: "0.85rem" }}>
-            © {new Date().getFullYear()} {COMPANY.dba}. All rights reserved.
+            © {new Date().getFullYear()} {COMPANY.legalName}. All rights reserved.
           </p>
         </div>
       </div>

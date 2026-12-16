@@ -79,30 +79,36 @@ export function ContactPage() {
               </article>
               <article className="card soft">
                 <div className="eyebrow">
-                  <MapPin size={12} /> Office
+                  <MapPin size={12} /> Business (IAA)
                 </div>
                 <p>
                   {COMPANY.legalName}
                   <br />
-                  Trading as {COMPANY.dba}
-                  <br />
-                  Licence {COMPANY.licenseNumber}
-                  <br />
                   {COMPANY.officeAddress}
+                  <br />
+                  Business: {COMPANY.businessPhone}
+                  <br />
+                  Direct dial: {COMPANY.directDial}
+                  <br />
+                  Mobile: {COMPANY.mobilePhone}
                 </p>
               </article>
               <article className="card soft">
                 <div className="eyebrow">
-                  <MapPin size={12} /> Registered
+                  <MapPin size={12} /> Postal / service
                 </div>
-                <p>{COMPANY.registeredAddress}</p>
+                <p>
+                  Postal: {COMPANY.postalAddress}
+                  <br />
+                  Address for service: {COMPANY.registeredAddress}
+                </p>
               </article>
               <article className="card soft">
                 <div className="eyebrow">
                   <BadgeCheck size={12} /> IAA licence
                 </div>
                 <p>
-                  {IAA_ADVISER.nameShort} · {IAA_ADVISER.licenceNumber}
+                  {IAA_ADVISER.name} · {IAA_ADVISER.licenceNumber} · {IAA_ADVISER.role}
                 </p>
                 <a
                   href={IAA_ADVISER.registerUrl}
